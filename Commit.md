@@ -21,7 +21,7 @@ Neste documento utilizamos uma versão simplificada das recomendações do proje
 
 ## O commit contém os seguintes elementos estruturais:
 
-### Tipo:
+### Tipo
 
 O tipo do commit é fundamental  para comunicar a intenção do autor. 
 
@@ -42,7 +42,7 @@ Entre os tipos previstos estão os seguintes:
 > * refactor - refatoração do código que não envolva correção de erro ou nova funcionalidade para o usuário, como renomear variáveis, mover arquivos etc.
 > * test 	- adição ou modificação de testes que não envolvam mudança do código em produção.
 
-### Descrição: 
+### Descrição 
 Uma breve descrição do commit
 
 - obrigatória
@@ -50,7 +50,7 @@ Uma breve descrição do commit
 - use apenas minúsculas
 - deve ser seguido de uma linha branca, quando houver outros elementos
 
-### Corpo:
+### Corpo
 
 Caso seja necessário dar uma explicação mais detalhada do commit 
 
@@ -60,7 +60,7 @@ Caso seja necessário dar uma explicação mais detalhada do commit
 - deve começar depois de uma linha em branco após a descrição
 - deve ser seguido de uma linha branca, quando houver rodapé
 
-### Rodapé:
+### Rodapé
 
 Pode conter várias linhas, contendo informações como:
 
