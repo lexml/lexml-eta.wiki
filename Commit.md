@@ -25,28 +25,24 @@ Neste documento utilizamos uma versão simplificada das recomendações do proje
 
 O tipo do commit é fundamental  para comunicar a intenção do autor. 
 
-obrigatório
-use apenas minúsculas
-se a mudança provocar quebra de compatibilidade da API, deve ser usado o símbolo ! logo após o tipo ( ex: feat! ) e, se for necessário maior detalhamento, pode-se utilizar o
+* obrigatório
+* use apenas minúsculas
+* se a mudança provocar quebra de compatibilidade da API, deve ser usado o símbolo ! logo após o tipo ( ex: feat! ) e, se for necessário maior detalhamento, pode-se utilizar o rodapé.
+
 Entre os tipos previstos estão os seguintes:
 
-* feat	- nova funcionalidade para o usuário (MINOR).
-* fix	- correção de erro para o usuário (PATCH).
-* cut	- removing the capability or functions
-* perf	- melhoria de performance (PATCH).
-* docs	- mudança na documentação.
-* style	- mudança em formatação, textos de mensagem etc.
-* build	- mudanças no build, dependências externas ou outras mudanças irrelevantes para o usuário
-* ci	- mudanças na configuração de arquivos e scripts de integração contínua
-* refactor - refatoração do código que não envolva correção de erro ou nova funcionalidade para o usuário, como renomear variáveis, mover arquivos etc.
-* test 	- adição ou modificação de testes que não envolvam mudança do código em produção.
+> * feat	- nova funcionalidade para o usuário (MINOR).
+> * fix	- correção de erro para o usuário (PATCH).
+> * cut	- removing the capability or functions
+> * perf	- melhoria de performance (PATCH).
+> * docs	- mudança na documentação.
+> * style	- mudança em formatação, textos de mensagem etc.
+> * build	- mudanças no build, dependências externas ou outras mudanças irrelevantes para o usuário
+> * ci	- mudanças na configuração de arquivos e scripts de integração contínua
+> * refactor - refatoração do código que não envolva correção de erro ou nova funcionalidade para o usuário, como renomear variáveis, mover arquivos etc.
+> * test 	- adição ou modificação de testes que não envolvam mudança do código em produção.
 
-**Observação:**
-- obrigatório
-- use apenas minúsculas
-- se a mudança provocar quebra de compatibilidade da API, deve ser usado o símbolo ! logo após o tipo ( ex: feat! ) e, se for necessário maior detalhamento, pode-se utilizar o 
-
-### descrição: 
+### Descrição: 
 Uma breve descrição do commit
 
 - obrigatória
