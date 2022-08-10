@@ -16,4 +16,5 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 
 ### Aditiva
 1. Escolher o dispositivo
+2. Verificar a geração da numeração dos dis
 
