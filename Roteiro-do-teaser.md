@@ -12,7 +12,8 @@
 O tipo de edição será WYSIWYG (What You See Is What You Get).
 1. Escolher o dispositivo, incluir o texto e utilizar a formatação negrito e itálico.
 2. Apresentar o comando de emenda gerado.
-3. Alterar outros textos da proposição para apresentar a barra de alerta
+3. Alterar outros dispositivos para apresentar a barra de alerta
 
-### 
+### Aditiva
+1. Escolher o dispositivo
 
