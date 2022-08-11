@@ -16,5 +16,8 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 
 ### Aditiva
 1. Escolher o dispositivo
-2. Verificar a geração da numeração dos dis
+2. Verificar a geração da numeração do dispositivo de forma automática
+3. Verificar a exibição dos alertas inline
+4. Utilizar o enter no final com ponto para exibir o parágrafo
+5. Utilizar o enter no final com ponto e vírgula para gerar novo inciso
 
