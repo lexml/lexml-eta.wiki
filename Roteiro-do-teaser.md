@@ -29,5 +29,7 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 
 ### Alteração de norma vigente
 1. Mostrar o assistente de criação 
-2. Inserir um item específico. Exemplo: alínea d do inciso 1 do parágrafo 
-
+2. Inserir um item específico. Exemplo: alínea d do inciso 1 do parágrafo 3º do artigo 2º
+3. Exibir Omissis
+4. Exibir Alínea, item
+5. Mostrar link para norma original no normas.leg.br
