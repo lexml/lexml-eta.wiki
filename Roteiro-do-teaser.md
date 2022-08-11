@@ -33,3 +33,5 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 3. Exibir Omissis
 4. Exibir Alínea, item
 5. Mostrar link para norma original no normas.leg.br
+
+## Descrição do roteiro para o vídeo
