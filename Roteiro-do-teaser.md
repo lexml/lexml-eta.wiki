@@ -19,5 +19,12 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 2. Verificar a geração da numeração do dispositivo de forma automática
 3. Verificar a exibição dos alertas inline
 4. Utilizar o enter no final com ponto para exibir o parágrafo
-5. Utilizar o enter no final com ponto e vírgula para gerar novo inciso
+5. Utilizar o enter no final com ponto e vírgula para gerar novo inciso e fazer a validação
+6. Utilizar o enter no final com dois pontos para geração da alínea
+7. Mostrar o comando de emenda
+8. Mostrar o undo e redo
+9. Mostrar o parágrafo único e quando der o enter, criar o próximo parágrafo
+10. Posicionar no primeiro artigo, usar a opção Adicionar artigo antes para mostrar o artigo 0
+11. Posicionar no mesmo artigo, usar a opção Adicionar artigo depois para mostrar as demais numerações 1.1, 1.2 em diante
+
 
