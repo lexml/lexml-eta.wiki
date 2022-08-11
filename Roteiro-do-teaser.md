@@ -27,4 +27,7 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 10. Posicionar no primeiro artigo, usar a opção Adicionar artigo antes para mostrar o artigo 0
 11. Posicionar no mesmo artigo, usar a opção Adicionar artigo depois para mostrar as demais numerações 1.1, 1.2 em diante
 
+### Alteração de norma vigente
+1. Mostrar o assistente de criação 
+2. Inserir um item específico. Exemplo: alínea d do inciso 1 do parágrafo 
 
