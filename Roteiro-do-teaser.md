@@ -35,3 +35,4 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 5. Mostrar link para norma original no normas.leg.br
 
 ## Descrição do roteiro para o vídeo
+O Editor de Emendas é uma 
