@@ -7,6 +7,8 @@
 1. Apresentar as opções de menu e tecla de atalho.
 2. Escolher o dispositivo e fazer a supressão.
 3. Apresentar o comando de emenda gerado.
+4. Utilizar supressão de dispositivos pai e filho.
+5. Diferenciar supressão de exclusão.
 
 ### Modificativa
 O tipo de edição será WYSIWYG (What You See Is What You Get).
@@ -26,6 +28,8 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 9. Mostrar o parágrafo único e quando der o enter, criar o próximo parágrafo
 10. Posicionar no primeiro artigo, usar a opção Adicionar artigo antes para mostrar o artigo 0
 11. Posicionar no mesmo artigo, usar a opção Adicionar artigo depois para mostrar as demais numerações 1.1, 1.2 em diante
+11.1 Utilizar numeração intercalada. Exemplos 1.a, 1.1 etc
+12. Utilizar notas de alteração - NR, tem a C e a nada.
 
 ### Alteração de norma vigente
 1. Mostrar o assistente de criação 
@@ -33,6 +37,3 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 3. Exibir Omissis
 4. Exibir Alínea, item
 5. Mostrar link para norma original no normas.leg.br
-
-## Descrição do roteiro para o vídeo
-O Editor de Emendas é uma 
