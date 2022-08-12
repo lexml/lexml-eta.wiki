@@ -1,6 +1,7 @@
 ## Recursos
 * Software(s) para produção e edição dos vídeos.
 * Roteiro para cada vídeo.
+* Considerar a compatibilidade com plugin Grammarly.
 
 ## Estratégia
 * Elaboração de 4 (quatro) tipos vídeos: teaser, principais funcionalidades, melhores praticas e dicas.
