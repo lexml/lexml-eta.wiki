@@ -8,3 +8,4 @@
 
 ## Elaboração dos vídeos 
 * [Teaser](https://github.com/lexml/lexml-eta/wiki/Roteiro-do-teaser)
+* [Funcionalidades](https://github.com/lexml/lexml-eta/wiki/Roteiros-das-funcionalidades)
