@@ -1,4 +1,4 @@
-[Voltar](https://github.com/lexml/lexml-eta/wiki/Roteiro-teaser)
+[Voltar](https://github.com/lexml/lexml-eta/wiki/Roteiro-do-teaser)
 
 ## Editor de Emendas
 
