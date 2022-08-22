@@ -41,4 +41,4 @@ O tipo de edição será WYSIWYG (What You See Is What You Get).
 5. Mostrar link para norma original no normas.leg.br
 
 ## Descrição do roteiro
-* [Minuta roteiro Teaser](https://github.com/lexml/lexml-eta/wiki/Planejamento-dos-v%C3%ADdeos-de-utiliza%C3%A7%C3%A3o-do-Editor-para-os-usu%C3%A1rios)
+* [Minuta roteiro Teaser](https://github.com/lexml/lexml-eta/wiki/Minuta-do-roteiro-teaser)
