@@ -5,6 +5,6 @@
 * [Emenda modficativa](https://www.vidline.com/share/V0XAEH36EB/5274db28c7bae7d5dc585098c406649f)
 * [Diferenciando supressão e exclusão (remover)](https://www.vidline.com/share/V072WHV9N3/76074a78d6e546a0cf55d0d5ac7a106a)
 * [Alteração da norma](https://www.vidline.com/share/V0766H4NJ4/1e982ada159d10c2603f8ddf322dfd49)
-* [Emenda aditiva](https://www.vidline.com/video/V00YOHW5WM)
+* [Emenda aditiva](https://www.vidline.com/share/V0XG2H8KL2/e483e29d0cb4bbed11fcbbb1934d952d)
 
 ## Lista de roteiros
