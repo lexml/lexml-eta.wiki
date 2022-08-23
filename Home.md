@@ -3,5 +3,5 @@ Orientações para Desenvolvedores:
 
 Textos e Vídeos para usuários:
 * [Apresentação do Editor de Emendas](Apresenta%C3%A7%C3%A3o-do-Editor-de-Emendas)
-* [Planejamento dos vídeos para os usuários](https://github.com/lexml/lexml-eta/wiki/Planejamento-dos-v%C3%ADdeos-de-utiliza%C3%A7%C3%A3o-do-Editor-para-os-usu%C3%A1rios)
-* [Erros identificados para avaliação do time](https://github.com/lexml/lexml-eta/wiki/Erros-identificados-para-avalia%C3%A7%C3%A3o-do-time)
+* [Planejamento dos vídeos para os usuários](Planejamento-dos-v%C3%ADdeos-de-utiliza%C3%A7%C3%A3o-do-Editor-para-os-usu%C3%A1rios)
+* [Erros identificados para avaliação do time](Erros-identificados-para-avalia%C3%A7%C3%A3o-do-time)
