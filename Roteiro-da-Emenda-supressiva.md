@@ -2,12 +2,12 @@
 
 ## Saiba como elaborar uma Emenda supressiva
 
-Na aba Texto da proposição a ser emendada, selecione o dispositivo que será suprimido. À esquerda do dispositivo selecionado, clique na opção Suprimir.
+Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que será suprimido. À esquerda do dispositivo selecionado, clique no menu e, em seguida, selecione a opção _Suprimir_.
 
-O texto do dispositivo suprimido estará destacado com fonte vermelha e marcado para retirada na proposição. O comando de Emenda é gerado na Aba Comando com o texto Suprima-se com o nome do dispositivo.
+O texto do dispositivo suprimido é destacado com fonte vermelha,e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
 Quando o dispositivo possuir filhos, é feita a supressão da hierarquia completa.
 
-A qualquer momento, a supressão pode ser desfeita com a utilização do comando ctrl + z ou botão desfazer.
+A qualquer momento, a supressão pode ser desfeita. Para tanto, clique no menu à esquerda do dispositivo e selecione a opção _Abandonar modificações_. 
 
 
