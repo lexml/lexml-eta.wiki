@@ -2,4 +2,5 @@
 
 ## Saiba como elaborar uma Emenda aditiva
 
-A emenda aditiva consiste na inclusão de novos dispositivos.  
+Na aba Texto da proposição a ser emendada, selecione o dispositivo. À esquerda do dispositivo selecionado, selecione a opção de acordo com localização em que o dispositivo será adicionado.
+
