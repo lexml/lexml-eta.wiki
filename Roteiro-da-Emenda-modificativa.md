@@ -6,4 +6,4 @@ Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que ser
 
 O texto do dispositivo é destacado com fonte azul, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
-A qualquer momento, a alteração no dispositivo pode ser desfeita com o comando do teclado ctrl + z. 
+A qualquer momento, a alteração no dispositivo pode ser desfeita com o comando do teclado _ctrl + z_. 
