@@ -7,6 +7,6 @@ Quando o novo dispositivo é filho, selecione a opção _Adicionar depois_ e, em
 
 Após inclusão do novo dispositivo, faça a descrição do texto do dispositivo.
 
-O Editor apresenta mensagens informativas e de validação durante a elaboração do dispositivo.
+O Editor apresenta mensagens informativas e de validações durante a elaboração do dispositivo.
 
 
