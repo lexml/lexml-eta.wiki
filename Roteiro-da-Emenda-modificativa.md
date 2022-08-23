@@ -2,10 +2,10 @@
 
 ## Saiba como elaborar uma Emenda modificativa
 
-Selecione a proposição e acesse a opção Ok para exibir o texto na íntegra.
+Na aba Texto da proposição a ser emendada, selecione o dispositivo que será alterado e faça os ajustes no texto. 
 
-Na aba Texto, selecione o dispositivo que será alterado e faça os ajustes no texto. O comando de Emenda é gerado na Aba Comando.
+O comando de Emenda é gerado na Aba Comando.
 
-A qualquer momento, utilize a barra de ferramentas do menu superior para formatar o texto, cancelar ou refazer a ação.
+A qualquer momento, utilize a barra de ferramentas do menu superior para formatar o texto ou restaurar a ação.
 
 
