@@ -2,7 +2,7 @@
 
 ## Saiba como elaborar uma Emenda supressiva
 
-Selecione a proposição e acesse a opção Ok para que o texto na íntegra seja exibido.
+Selecione a proposição e acesse a opção Ok para exibir o texto na íntegra.
 
 Na aba Texto, selecione o dispositivo que será suprimido. À esquerda do dispositivo selecionado, clique na opção Suprimir.
 
