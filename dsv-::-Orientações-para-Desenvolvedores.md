@@ -1,1 +1,0 @@
-Recomendações para o commit
