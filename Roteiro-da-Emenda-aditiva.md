@@ -5,6 +5,8 @@ Na aba **Texto** da proposição a ser emendada, selecione um dispositivo que se
 
 Quando o novo dispositivo é filho, selecione a opção _Adicionar depois_ e, em seguida, utilize o comando do teclado Tab.
 
-Após inclusão do novo dispositivo, faça a descrição do texto do dispositivo e observe as mensagens de validação que o Editor apresentar durante a elaboração.
+Após inclusão do novo dispositivo, faça a descrição do texto do dispositivo.
+
+O Editor apresenta mensagens informativas e de validação durante a elaboração do dispositivo.
 
 
