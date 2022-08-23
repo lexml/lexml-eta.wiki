@@ -7,5 +7,5 @@
 * [Alteração da norma](https://www.vidline.com/share/V0766H4NJ4/1e982ada159d10c2603f8ddf322dfd49)
 * [Emenda aditiva](https://www.vidline.com/share/V0XG2H8KL2/e483e29d0cb4bbed11fcbbb1934d952d)
 
-## Lista de roteiros
+## Descrição dos roteiros
 * [Emenda supressiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-supressiva)
