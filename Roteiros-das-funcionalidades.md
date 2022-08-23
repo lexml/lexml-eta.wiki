@@ -8,3 +8,4 @@
 * [Emenda aditiva](https://www.vidline.com/share/V0XG2H8KL2/e483e29d0cb4bbed11fcbbb1934d952d)
 
 ## Lista de roteiros
+* [Emenda supressiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-supressiva)
