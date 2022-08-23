@@ -8,6 +8,6 @@ O texto do dispositivo suprimido estará destacado com fonte vermelha e marcado 
 
 Quando o dispositivo possuir filhos, é feita a supressão da hierarquia completa.
 
-A qualquer momento, utilize a barra de ferramentas do menu superior para restaurar a ação.
+A qualquer momento, a supressão pode ser desfeita com a utilização do comando ctrl + z ou botão desfazer.
 
 
