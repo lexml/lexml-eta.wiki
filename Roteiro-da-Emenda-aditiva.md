@@ -1,8 +1,10 @@
 [Voltar](https://github.com/lexml/lexml-eta/wiki/Roteiros-das-funcionalidades)
 
 ## Saiba como elaborar uma Emenda aditiva
-Na aba **Texto **da proposição a ser emendada, selecione o dispositivo que será adicionado. À esquerda do dispositivo selecionado, selecione a opção de acordo com localização em que o dispositivo será adicionado. 
+Na aba **Texto** da proposição a ser emendada, selecione um dispositivo que será utilizado como referência para criação do novo. À esquerda do dispositivo selecionado, clique na opção de acordo com localização em que o dispositivo será adicionado. Quando o novo dispositivo for criado antes do selecionado, utilize a opção _Adicionar antes_. Caso contrário, utilize a opção _Adicionar depois_.
 
-Quando o novo dispositivo for criado antes do selecionado, utilize a opção **Adicionar antes**. Caso contrário, utilize a opção **Adicionar depois**.
+Quando o novo dispositivo é filho, selecione a opção _Adicionar depois_ e, em seguida, utilize o comando do teclado Tab.
+
+Após inclusão do novo dispositivo, faça a elaboração do texto do dispositivo e observe as mensagens de validação que o Editor apresentar.
 
 
