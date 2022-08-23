@@ -4,7 +4,7 @@
 
 Na aba Texto da proposição a ser emendada, selecione o dispositivo que será suprimido. À esquerda do dispositivo selecionado, clique na opção Suprimir.
 
-O texto do dispositivo é suprimido e o comando de Emenda é gerado na Aba Comando.
+O texto do dispositivo suprimido estará riscado e com fonte vermelha. O comando de Emenda é gerado na Aba Comando com o texto Suprima-se com o nome do dispositivo.
 
 Quando o dispositivo possuir filhos, é feita a supressão da hierarquia completa.
 
