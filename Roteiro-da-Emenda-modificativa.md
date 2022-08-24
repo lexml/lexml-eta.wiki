@@ -1,4 +1,4 @@
-[Voltar](https://github.com/lexml/lexml-eta/wiki/Roteiros-das-funcionalidades)
+[Voltar](Roteiros-das-funcionalidades)
 
 ## Saiba como elaborar uma Emenda modificativa
 
@@ -6,4 +6,4 @@ Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que ser
 
 O texto do dispositivo é destacado com fonte azul, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
-A qualquer momento, a alteração no dispositivo pode ser desfeita com o comando do teclado _ctrl + z_. 
+A qualquer momento, a modificação poderá ser desfeita. Para tanto, clique no menu à esquerda do dispositivo e selecione a opção _Abandonar modificações_.
