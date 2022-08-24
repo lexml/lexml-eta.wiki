@@ -1,8 +1,9 @@
 [Voltar](Roteiros-das-funcionalidades)
 
 ## Como diferenciar supressão de remoção
-Supressão e remoção possuem diferenças de utilização no Editor de Emendas.
+Suprimir e Remover são duas ações distintas  no Editor de Emendas.
 
-A supressão pressupõe que o dispositivo esteja no texto da proposição ou norma. A ação de suprimir apresenta o texto em vermelho, incluindo os dispositivos filhos, e a geração do comando de Emenda.
+A supressão é uma ação legislativa, em que se propõe a retirada de um dispositivo do texto da proposição ou da norma que esteja sendo objeto de emendamento. 
+A ação de Suprimir apresenta o texto em vermelho, incluindo dispositivos filhos, e a geração do comando de Emenda.
 
-A remoção pressupõe a inclusão do dispositivo para que faça parte da proposição ou norma. A ação de remoção exclui o dispositivo e o comando de Emenda não é gerado. 
+A remoção é uma ação de edição, em que se pretende excluir um dispositivo que não faz parte da proposição ou norma, e, portanto, adicionado durante a edição. A ação de Remover simplesmente exclui o dispositivo adicionado. 
