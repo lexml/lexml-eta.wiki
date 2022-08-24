@@ -6,7 +6,7 @@
 Na aba *Texto* da proposição a ser emendada, selecione o Capítulo.
 À esquerda do dispositivo selecionado, clique no menu e, em seguida, selecione a opção Adicionar Artigo depois. O novo artigo será adicionado logo após o Capítulo.
 
-### Criando um artigo após o Art. 2º
+### Criando um artigo após um outro artigo
 Na aba *Texto* da proposição a ser emendada, selecione o Art. 2º.
 Escolha uma das seguintes alternativas:
 * À esquerda do dispositivo selecionado, clique no menu e, em seguida, selecione a opção Adicionar Artigo depois.
