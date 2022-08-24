@@ -12,4 +12,5 @@
 * [Emenda modificativa](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-modificativa)
 * [Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva)
 * [Mais exemplos de adição de dispositivos](Mais+exemplos+de+adição+de+dispositivos)
-* [Diferenciando supressão e exclusão (remover)](https://github.com/lexml/lexml-eta/wiki/Roteiro-de-Diferenciando-supress%C3%A3o-e-exclus%C3%A3o-(remover))
+* [Diferenciando supressão e exclusão (remover)](https://github.com/lexml/lexml-eta/wiki/Roteiro-de-Diferenciando-supress%C3%A3o-e-exclus%C3%A3o-(remover)
+* [Norma alterada](https://github.com/lexml/lexml-eta/wiki/Roteiro-de-Emenda-de-Norma-alterada)
