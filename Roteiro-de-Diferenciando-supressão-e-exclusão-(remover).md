@@ -1,3 +1,5 @@
+[Voltar](Roteiros-das-funcionalidades)
+
 ## Como diferenciar supressão de remoção
 Supressão e remoção possuem diferenças de utilização no Editor de Emendas.
 
