@@ -22,6 +22,8 @@ O novo inciso será adicionado logo após o artigo.
 ### Criando um parágrafo após os incisos de caput de um artigo
 Na aba *Texto* da proposição a ser emendada, selecione o último inciso do caput do artigo. Posicione o cursor ao final do texto, após o ponto final, e tecle Enter.
 
+O novo parágrafo será adicionado logo após o último inciso.
+
 ### Criando alíneas em um inciso
 Na aba *Texto* da proposição a ser emendada, selecione o inciso. Modifique o texto do artigo, de modo que termine com dois pontos (:) e, em seguida, tecle Enter.
 
