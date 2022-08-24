@@ -1,5 +1,5 @@
 ## Como diferenciar supressão de remoção
-Supressão e remoção no Editor de Emendas possuem diferenças de utilização.
+Supressão e remoção possuem diferenças de utilização no Editor de Emendas.
 
 A supressão pressupõe que o dispositivo esteja no texto da proposição ou norma. A ação de suprimir apresenta o texto em vermelho, incluindo os dispositivos filhos, e a geração do comando de Emenda.
 
