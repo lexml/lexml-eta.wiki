@@ -1,0 +1,1 @@
+## Como diferenciar supressão de remoção
