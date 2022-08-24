@@ -10,3 +10,4 @@
 ## Descrição dos roteiros
 * [Emenda supressiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-supressiva)
 * [Emenda modificativa](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-modificativa)
+* [Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva)
