@@ -9,4 +9,4 @@ Após inclusão do novo dispositivo, faça a descrição do texto do dispositivo
 
 O Editor apresenta mensagens informativas e de validações durante a elaboração do dispositivo.
 
-
+O texto do dispositivo criado é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba Comando.
