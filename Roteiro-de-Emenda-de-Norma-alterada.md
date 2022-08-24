@@ -9,5 +9,5 @@ Informe os campos da norma a ser alterada que são: tipo da norma, número, data
 
 O Editor cria o novo artigo citando a norma e o dispositivo de maneira estruturada. Os dispositivos apresentarão um rótulo _Existente_ para indicar que o dispositivo já existe na norma na criação ou alteração da Emenda.
 
-O texto do dispositivo da norma alterada é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba Comando.
+O texto do dispositivo da norma alterada é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
