@@ -1,5 +1,5 @@
 ## Como utilizar os Recursos de formatação e apoio
-O Editor possui dois tipos de recursos de formatação e apoio ao usuário que são: caixa de ferramentas, abas e comandos do teclado.
+O Editor possui três tipos de recursos de formatação e apoio ao usuário que são: caixa de ferramentas, abas e comandos do teclado.
 
 A caixa de ferramentas oferece opções de formatação de texto e ações para desfazer ou refazer alguma ação no sistema.
 
