@@ -5,9 +5,14 @@ Transformar dispositivo consiste em alterar um dispositivo para outro para uma h
 
 Considere um exemplo hipotético de criação de uma hierarquia de dispositivos começando pelo artigo e finalizando em um item. Como fazer uma transformação?
 
-Faça a adição dos dispositivos Artigo, parágrafo, inciso, alínea e item. Consulte o procedimento de [Criar Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva).
+Faça a inclusão dos dispositivos Artigo, parágrafo, inciso, alínea e item. Consulte o roteiro de [Criar Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva).
 
-Após a criação da hierarquia, selecione um dos dispositivos
+Após a criação da hierarquia, selecione um dos dispositivos e à esquerda deste, clique no menu e selecione a opção _Transformar_.
+
+As transformações oferecidas pelo sistema são:
+Artigo <-> Parágrafo 
+
+ 
 
 
 
