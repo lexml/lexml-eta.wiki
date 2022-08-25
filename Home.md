@@ -7,4 +7,4 @@ Textos e Vídeos para usuários:
 * [Erros identificados para avaliação do time](Erros-identificados-para-avalia%C3%A7%C3%A3o-do-time)
 
 Homologação:
-* 
+* [Roteiros de homologação](https://github.com/lexml/lexml-eta/wiki/Lista-de-roteiros-de-homologa%C3%A7%C3%A3o)
