@@ -10,7 +10,11 @@ Faça a inclusão dos dispositivos Artigo, parágrafo, inciso, alínea e item. C
 Após a criação da hierarquia, selecione um dos dispositivos e à esquerda deste, clique no menu e selecione a opção _Transformar_.
 
 As transformações oferecidas pelo sistema são:
-Artigo <-> Parágrafo 
+* Artigo para Parágrafo
+* Parágrafo para Artigo ou Inciso
+* Inciso para Parágrafo
+* Alínea para Inciso
+* Item para Alínea 
 
  
 
