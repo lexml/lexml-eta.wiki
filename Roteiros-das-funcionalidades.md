@@ -13,4 +13,4 @@
 * [Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva)
 * [Mais exemplos de adição de dispositivos](Mais+exemplos+de+adição+de+dispositivos)
 * [Diferenciando Suprimir de Remover dispositivo](Roteiro-de-Diferenciando-Suprimir-e-Remover-dispositivo) 
-* [Norma alterada](https://github.com/lexml/lexml-eta/wiki/Roteiro-de-Emenda-de-Norma-alterada)
+* [Como propor a alteração de uma Norma Vigente](Roteiro-de-Emenda-de-Norma-alterada)
