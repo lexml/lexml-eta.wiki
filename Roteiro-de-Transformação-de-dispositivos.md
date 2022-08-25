@@ -16,7 +16,7 @@ As transformações oferecidas pelo sistema são:
 * Alínea para Inciso
 * Item para Alínea 
 
-O texto do dispositivo da norma alterada é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
+O texto do dispositivo criado pela transformação é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
  
 
 
