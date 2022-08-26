@@ -1,23 +1,42 @@
 [Voltar](Roteiros-das-funcionalidades)
 
-## Como transformar dispositivos
-Transformar dispositivo consiste em alterar um dispositivo para outro para uma hierarquia entre dispositivos adicionados.
+## Como transformar os dispositivos
+Transformar dispositivo consiste em alterar o tipo de um dispositivo para outro como, por exemplo, de artigo para parágrafo.
 
-Considere um exemplo hipotético de criação de uma hierarquia de dispositivos começando pelo artigo e finalizando em um item. Como fazer uma transformação?
+As transformações oferecidas pelo editor são:
+* Artigo em Parágrafo
+* Parágrafo em Artigo 
+* Parágrafo em Inciso
+* Inciso em Parágrafo
+* Inciso em Alínea
+* Alínea em Inciso
+* Alínea em Item
+* Item em Alínea 
 
-Faça a inclusão dos dispositivos Artigo, parágrafo, inciso, alínea e item. Consulte o roteiro de [Criar Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva).
+Quando o dispositivo transformado tem filhos, esses são automaticamente convertidos para tipos compatíveis, sempre que isso for possível. Por exemplo, um parágrafo transformado em inciso terá seus incisos convertidos automaticamente para alíneas. 
 
-Após a criação da hierarquia, selecione um dos dispositivos e à esquerda deste, clique no menu e selecione a opção _Transformar_.
+Há também um caso especial de transformação: quando se pretende omitir dispositivos em alteração de Norma.
 
-As transformações oferecidas pelo sistema são:
-* Artigo para Parágrafo
-* Parágrafo para Artigo ou Inciso
-* Inciso para Parágrafo
-* Alínea para Inciso
-* Item para Alínea 
+![Captura de tela de 2022-08-25 18-38-43](https://user-images.githubusercontent.com/1719064/186774071-2097cf3a-4fe5-43fd-8da0-cb7fc00d60a7.png)
 
-O texto do dispositivo criado pela transformação é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
+
+> O comando de Emenda é atualizado automaticamente na Aba **Comando**.
  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
