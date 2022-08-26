@@ -5,7 +5,7 @@ O Editor possui dois tipos de recursos de formatação e apoio ao usuário que s
 
 A **Caixa de Ferramentas** oferece opções de formatação de texto e ações para desfazer ou refazer alguma ação no sistema.
 
-As **abas** estão divididas em dois grupos: cadastro e apoio na elaboração da Emenda.
+As **abas** estão divididas em dois grupos: edição e apoio à elaboração da Emenda.
 * As abas de edição: _Texto_, _Justificativa_, _Data e Autoria_;
 * As abas de apoio: _Avisos_, _Comando de Emenda_, _Dicas_ e _Atalhos_.
  * A aba _Avisos_ apresenta mensagens de alerta para o usuário;
