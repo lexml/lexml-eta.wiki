@@ -2,9 +2,11 @@
 
 ## Saiba como elaborar uma Emenda supressiva
 
-Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que será suprimido. À esquerda do dispositivo selecionado, clique no menu e, em seguida, selecione a opção _Suprimir_.
+A supressão é uma ação legislativa, em que se propõe a retirada de um dispositivo do texto da proposição ou da norma que esteja sendo objeto de emendamento.
 
-A supressão é uma ação legislativa, em que se propõe a retirada de um dispositivo do texto da proposição ou da norma que esteja sendo objeto de emendamento
+Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que será suprimido. 
+
+À esquerda do dispositivo selecionado, clique no menu e, em seguida, selecione a opção _Suprimir_.
 
 O texto do dispositivo suprimido é destacado com fonte vermelha é tachado (riscado), e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
