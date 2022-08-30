@@ -10,7 +10,7 @@ Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que ser
 
 O texto do dispositivo suprimido é destacado com fonte vermelha é tachado (riscado), e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
-Quando o dispositivo possuir filhos, é feita a supressão da hierarquia completa.
+Quando o dispositivo possuir outros dispositivos subordinados (ex: artigo com parágrafos), é feita a supressão da hierarquia completa.
 
 A qualquer momento, a supressão poderá ser desfeita. Para tanto, clique no menu à esquerda do dispositivo e selecione a opção _Abandonar modificações_. 
 
