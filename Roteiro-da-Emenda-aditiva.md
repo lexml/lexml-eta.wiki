@@ -1,4 +1,4 @@
-[Voltar](Roteiros-das-funcionalidades)
+[Voltar](https://github.com/lexml/lexml-eta/wiki/Ajuda)
 
 ## Saiba como elaborar uma Emenda aditiva
 Na aba **Texto** da proposição a ser emendada, selecione um dispositivo que será utilizado como referência para criação do novo. 
