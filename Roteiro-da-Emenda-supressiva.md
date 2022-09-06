@@ -1,4 +1,4 @@
-[Voltar](Roteiros-das-funcionalidades)
+[Voltar](https://github.com/lexml/lexml-eta/wiki/Ajuda)
 
 ## Saiba como elaborar uma Emenda supressiva
 
