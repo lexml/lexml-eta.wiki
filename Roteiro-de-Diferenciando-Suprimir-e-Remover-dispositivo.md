@@ -1,4 +1,4 @@
-[Voltar](Roteiros-das-funcionalidades)
+[Voltar](https://github.com/lexml/lexml-eta/wiki/Ajuda)
 
 ## Como diferenciar Suprimir de Remover dispositivo
 Suprimir e Remover são duas ações distintas  no Editor de Emendas.
