@@ -1,4 +1,4 @@
-[Voltar](Roteiros-das-funcionalidades)
+[Voltar](https://github.com/lexml/lexml-eta/wiki/Ajuda)
 
 ## Como propor a alteração de uma Norma Vigente
 Na aba **Texto** da proposição a ser emendada, selecione um Artigo que será utilizado como referência para criação do novo.
