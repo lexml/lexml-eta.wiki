@@ -1,4 +1,4 @@
-[Voltar](Roteiros-das-funcionalidades)
+[Voltar](https://github.com/lexml/lexml-eta/wiki/Ajuda)
 
 ## Como transformar os dispositivos
 Transformar dispositivo consiste em alterar o tipo de um dispositivo para outro como, por exemplo, de artigo para parágrafo.
