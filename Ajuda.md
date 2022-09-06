@@ -1,4 +1,6 @@
-A página é um guia de utilização do Editor de Emendas. Consulte um dos endereços abaixo conforme necessidade:
+A página é um guia de utilização do Editor de Emendas. 
+
+Os endereços abaixo contém instruções para o usuário. Consulte conforme necessidade.
 
 * [Como elaborar uma Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva)
 * [Como elaborar uma Emenda modificativa](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-modificativa)
