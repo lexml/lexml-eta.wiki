@@ -1,6 +1,7 @@
 A página é um guia de utilização do Editor de Emendas. Consulte um dos endereços abaixo conforme necessidade:
 
 * [Como elaborar uma Emenda aditiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-aditiva)
+* [Como adicionar dispositivos com o teclado](https://github.com/lexml/lexml-eta/wiki/Mais-exemplos-de-adi%C3%A7%C3%A3o-de-dispositivos)
 * [Como elaborar uma Emenda modificativa](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-modificativa)
 * [Como elaborar uma Emenda supressiva](https://github.com/lexml/lexml-eta/wiki/Roteiro-da-Emenda-supressiva)
 * [Como diferenciar Suprimir de Remover dispositivo](https://github.com/lexml/lexml-eta/wiki/Roteiro-de-Diferenciando-Suprimir-e-Remover-dispositivo)
